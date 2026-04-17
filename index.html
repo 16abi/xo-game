@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="game">XO GAME</h1>
+    <div id="div">
+    <button id="btn_1" onclick="click1()"></button>
+    <button id="btn_2" onclick="click2()"></button>
+    <button id="btn_3" onclick="click3()"></button>
+    <button id="btn_4" onclick="click4()"></button>
+    <button id="btn_5" onclick="click5()"></button>
+    <button id="btn_6" onclick="click6()"></button>
+    <button id="btn_7" onclick="click7()"></button>
+    <button id="btn_8" onclick="click8()"></button>
+    <button id="btn_9" onclick="click9()"></button>
+    </div>
+
+</body>
+</html>
+
+<script>
+var count=0; 
+function wino(){
+    if((one.innerHTML == two.innerHTML && one.innerHTML == three.innerHTML && one.innerHTML!=""  && two.innerHTML!="" && three.innerHTML!="")||(one.innerHTML ==four.innerHTML && one.innerHTML == seven.innerHTML && one.innerHTML!=""  && four.innerHTML!="" && seven.innerHTML!="")||(one.innerHTML==five.innerHTML && one.innerHTML ==nine.innerHTML && one.innerHTML!=""  && five.innerHTML!="" && nine.innerHTML!="")||(two.innerHTML==five.innerHTML && two.innerHTML ==eight.innerHTML && five.innerHTML!=""  && two.innerHTML!="" && eight.innerHTML!="")||(three.innerHTML == five.innerHTML && three.innerHTML == seven.innerHTML && three.innerHTML!=""  && five.innerHTML!="" && seven.innerHTML!="" )||(three.innerHTML == six.innerHTML && three.innerHTML == nine.innerHTML && six.innerHTML!=""  && nine.innerHTML!="" && three.innerHTML!="") || (four.innerHTML == five.innerHTML && four.innerHTML == six.innerHTML  && four.innerHTML!=""  && five.innerHTML!="" && six.innerHTML!="")|| (seven.innerHTML == eight.innerHTML && seven.innerHTML == nine.innerHTML && seven.innerHTML!=""  && eight.innerHTML!="" && nine.innerHTML!="") ){    
+        alert("WINNER IS O");
+        window.location.reload();
+    } 
+    else  if((one.innerHTML != two.innerHTML && one.innerHTML != three.innerHTML && one.innerHTML!=""  && two.innerHTML!="" && three.innerHTML!="")||(one.innerHTML !=four.innerHTML && one.innerHTML != seven.innerHTML && one.innerHTML!=""  && four.innerHTML!="" && seven.innerHTML!="")||(one.innerHTML!=five.innerHTML && one.innerHTML !=nine.innerHTML && one.innerHTML!=""  && five.innerHTML!="" && nine.innerHTML!="")||(two.innerHTML!=five.innerHTML && two.innerHTML !=eight.innerHTML && five.innerHTML!=""  && two.innerHTML!="" && eight.innerHTML!="")||(three.innerHTML != five.innerHTML && three.innerHTML != seven.innerHTML && three.innerHTML!=""  && five.innerHTML!="" && seven.innerHTML!="" )||(three.innerHTML != six.innerHTML && three.innerHTML != nine.innerHTML && six.innerHTML!=""  && nine.innerHTML!="" && three.innerHTML!="") || (four.innerHTML != five.innerHTML && four.innerHTML != six.innerHTML  && four.innerHTML!=""  && five.innerHTML!="" && six.innerHTML!="")|| (seven.innerHTML != eight.innerHTML && seven.innerHTML != nine.innerHTML && seven.innerHTML!=""  && eight.innerHTML!="" && nine.innerHTML!="") ){
+    
+        alert("TIE");
+        window.location.reload();
+    }
+}
+ 
+
+function winx(){
+    if((one.innerHTML == two.innerHTML && one.innerHTML == three.innerHTML && one.innerHTML!=""  && two.innerHTML!="" && three.innerHTML!="")||(one.innerHTML ==four.innerHTML && one.innerHTML == seven.innerHTML && one.innerHTML!=""  && four.innerHTML!="" && seven.innerHTML!="")||(one.innerHTML==five.innerHTML && one.innerHTML ==nine.innerHTML && one.innerHTML!=""  && five.innerHTML!="" && nine.innerHTML!="")||(two.innerHTML==five.innerHTML && two.innerHTML ==eight.innerHTML && five.innerHTML!=""  && two.innerHTML!="" && eight.innerHTML!="")||(three.innerHTML == five.innerHTML && three.innerHTML == seven.innerHTML && three.innerHTML!=""  && five.innerHTML!="" && seven.innerHTML!="" )||(three.innerHTML == six.innerHTML && three.innerHTML == nine.innerHTML && six.innerHTML!=""  && nine.innerHTML!="" && three.innerHTML!="") || (four.innerHTML == five.innerHTML && four.innerHTML == six.innerHTML  && four.innerHTML!=""  && five.innerHTML!="" && six.innerHTML!="")|| (seven.innerHTML == eight.innerHTML && seven.innerHTML == nine.innerHTML && seven.innerHTML!=""  && eight.innerHTML!="" && nine.innerHTML!="") ){       
+        alert("WINNER IS X");
+        window.location.reload();
+            
+    }
+
+}
+        
+
+
+
+
+
+let one = document.getElementById("btn_1"); 
+function click1(){
+    count++;
+    if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        one.innerHTML="O";
+        wino();
+       
+    }
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        one.innerHTML="X";
+        winx();
+        
+    }
+}
+
+let two = document.getElementById("btn_2");
+function click2(){
+    count++;
+    if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        two.innerHTML="O";
+        wino();        
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        two.innerHTML="X";
+        winx(); 
+    }
+}
+
+let three = document.getElementById("btn_3");
+function click3(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        three.innerHTML="O";
+        wino();  
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        three.innerHTML="X";
+        winx();  
+    }
+}
+
+
+let  four = document.getElementById("btn_4");
+function click4(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        four.innerHTML="O";
+        wino();   
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        four.innerHTML="X";
+        winx(); 
+    }
+}
+
+let five = document.getElementById("btn_5");
+function click5(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        five.innerHTML="O"; 
+        wino();   
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        five.innerHTML="X";
+        winx();  
+    }
+}
+
+let six = document.getElementById("btn_6");
+function click6(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        six.innerHTML="O";
+        wino();   
+    }
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        six.innerHTML="X";
+        winx();
+    }
+}
+
+let seven = document.getElementById("btn_7");
+function click7(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        seven.innerHTML="O";
+        wino();  
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        seven.innerHTML="X";
+        winx();  
+    }
+}
+
+let  eight = document.getElementById("btn_8");
+function click8(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        eight.innerHTML="O";
+        wino();   
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        eight.innerHTML="X";
+        winx();  
+    }
+}
+
+let nine = document.getElementById("btn_9");
+function click9(){
+    count++;
+     if(count == 1 || count == 3|| count == 5|| count == 7 || count == 9  ){
+        nine.innerHTML="O";
+        wino();
+    }
+
+    else if(count == 2 || count == 4 || count == 6 || count == 8 ){
+        nine.innerHTML="X";
+        winx();
+    }
+}
+
+</script>

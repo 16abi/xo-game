@@ -1,0 +1,82 @@
+#game{
+    padding-left: 420px;
+}
+    
+    
+    
+#btn_1{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+    
+}
+
+#btn_2{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+#btn_3{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+} 
+
+#btn_4{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+#btn_5{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+#btn_6{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+#btn_7{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+#btn_8{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+}
+
+#btn_9{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    font-size: 40px;
+
+}
+
+#div{
+    display: flex;
+    gap: 20px;
+    padding-left: 400px;
+    padding-top: 50px;
+    flex-wrap: wrap;
+    width: 200px;
+    height: 20px;
+   
+}
+
